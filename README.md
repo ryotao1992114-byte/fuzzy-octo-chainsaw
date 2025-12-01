@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>リンク集</title>
 </head>
  <meta charset="UTF-8"> 
 <body>
